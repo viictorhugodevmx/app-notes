@@ -1,0 +1,21 @@
+<h1>Notas</h1>
+
+@if (notes().length === 0) {
+  <p>No hay notas</p>
+} @else {
+  <ul class="list">
+    @for (note of notes(); track note.id) {
+      <li class="item">
+        <div class="info">
+          <h3>{{ note.title }}</h3>
+          <p>{{ note.content }}</p>
+        </div>
+
+        <div class="actions">
+          <a [routerLink]="['/edit', note.id]">Editar</a>
+          <button (click)="delete(note.id)">Eliminar</button>
+        </div>
+      </li>
+    }
+  </ul>
+}

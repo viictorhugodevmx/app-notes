@@ -1,0 +1,19 @@
+<h1>Nueva nota</h1>
+
+<form (ngSubmit)="save()" class="form">
+  <input
+    type="text"
+    placeholder="Título"
+    [(ngModel)]="title"
+    name="title"
+  />
+
+  <textarea
+    placeholder="Contenido"
+    [(ngModel)]="content"
+    name="content"
+    rows="6"
+  ></textarea>
+
+  <button type="submit">Guardar</button>
+</form>

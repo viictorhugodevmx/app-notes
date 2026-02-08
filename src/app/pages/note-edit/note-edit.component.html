@@ -1,0 +1,21 @@
+<h1>Editar nota</h1>
+
+@if (note) {
+  <form (ngSubmit)="save()" class="form">
+    <input
+      type="text"
+      [(ngModel)]="title"
+      name="title"
+    />
+
+    <textarea
+      [(ngModel)]="content"
+      name="content"
+      rows="6"
+    ></textarea>
+
+    <button type="submit">Guardar cambios</button>
+  </form>
+} @else {
+  <p>Nota no encontrada</p>
+}
